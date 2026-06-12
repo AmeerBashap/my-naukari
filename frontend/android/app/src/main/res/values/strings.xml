@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Agentic Job Apply AI</string>
+    <string name="title_activity_main">Agentic Job Apply AI</string>
+    <string name="package_name">com.agentic.jobai</string>
+    <string name="custom_url_scheme">com.agentic.jobai</string>
+    <string name="accessibility_service_description">Automates Naukri job applications based on user criteria.</string>
+</resources>
